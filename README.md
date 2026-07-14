@@ -2,14 +2,14 @@
 Releases of CodeAnalyzer application
 
 How this app can help you?
-It helps you to analyze and understand include files and dependency and re-organize your code
+It helps you to analyse and understand include files and dependency and re-organize your code
 
-For myself I prefer modular architecture (better then monolithic, but take less resources then SOA or microservices) for modular architecture and especially if you care about cross-platform code you need to analyze al dependencies in your project.
+For myself I prefer modular architecture (better then monolithic, but take less resources then SOA or microservices) for modular architecture and especially if you care about cross-platform code you need to analyse al dependencies in your project.
 
 This application CAN NOT help if you have implicit dependencies, if they are solved through the linker like implicit function declaration.
 Use flag [-Wimplicit-function-declaration] at the compilation stage and after use the app.
 
-Languages for analyze
+Languages for analyse
 right now its realized for C and C++, because some another programming languages have modules by default.
 
 Operation System support
